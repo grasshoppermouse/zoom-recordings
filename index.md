@@ -17,3 +17,9 @@
 [Sep 22](https://wsu.zoom.us/rec/share/fs-p7plV7QWm1spQATZAcW8rXacPBmxOlFHwmLLmhzAPPgKNTjaLg_bM4Pq_gdOK.9EbA4wEA-DGgYRb3)
 
 [Sep 24](https://wsu.zoom.us/rec/share/GukZjbgmGbvP6Yn8iAEGDqSTmIXad3N6fiUES4goWdanYAdBhWUq0KtdV5cRKQkO.4doTIhpTnr43zy-I)
+
+[Sep 29](https://wsu.zoom.us/rec/share/_W1Zt2s6r_z79AOuOPuVteuBxqgSsod4_Am_PyM5eFsu-V539IpuunmhF_vZv_qL.zTzDqR_2qQZ1KtSM)
+
+[Oct 6](https://wsu.zoom.us/rec/share/kHdLamgqcquImYcvBQodELB_2lnc4utVDfvxvPA7wJLhG-0LaBv_5t5tHUiR1wLL.qYKWlJ39xU9pnZ0J)
+
+[Oct 8](https://wsu.zoom.us/rec/share/cTkntUfRDfOkeh11uS_D7IzJWe_tN75P8TRKRJE2Akcb0YpefVZ7rtqG4k2Gm9bH.xOl8sOmWb8uGr5T0)
