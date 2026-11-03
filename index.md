@@ -23,3 +23,13 @@
 [Oct 6](https://wsu.zoom.us/rec/share/kHdLamgqcquImYcvBQodELB_2lnc4utVDfvxvPA7wJLhG-0LaBv_5t5tHUiR1wLL.qYKWlJ39xU9pnZ0J)
 
 [Oct 8](https://wsu.zoom.us/rec/share/cTkntUfRDfOkeh11uS_D7IzJWe_tN75P8TRKRJE2Akcb0YpefVZ7rtqG4k2Gm9bH.xOl8sOmWb8uGr5T0)
+
+[Oct 13](https://wsu.zoom.us/rec/share/8aZVsFfr0VA6p_tAfhG8AWrnCnGRVTeWCkz3oy5YR0CINu0BEvG9ksEMfU9dujo.0lBdvfKyvfUyC-Ih)
+
+[Oct 15](https://wsu.zoom.us/rec/share/DPsjWpTG29HcaUhhwUXOlXj6P2W1nH7rYPpkySkIFHalwvoH_x7eB16Ut1gwfynn.utRT3CVI4DjvT1lu)
+
+[Oct 20](https://wsu.zoom.us/rec/share/VWutzHyGMIUaQUTfXl0h5C91ZxGm2X3ZPh6VwMVVDSkMgVKkSiwOBfyMrC5k78IE.j5y3utGcPCCZiIbF)
+
+[Oct 22](https://wsu.zoom.us/rec/share/1XuhCGeUbxZqg-RfCrSIlTKy-XIKDK68U5pbLnoTb1LxyQe5jumt6BsMmqtmccLI.LDR-mhRgtt50n8TJ)
+
+[Oct 29](https://wsu.zoom.us/rec/share/tzj9SdaOlj-fWDcs-Z1AWntjxysl5ml7fc8tS6NMn9bl1KROvBJuGLxlYDxV-Wyb.w9L6f6VwTfSES6DG)
